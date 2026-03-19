@@ -1,0 +1,13 @@
+{
+  "funasr_api_key": "",
+  "bili_sessdata": "",
+  "youtube_proxy": "",
+  "oss": {
+    "access_key_id": "",
+    "access_key_secret": "",
+    "endpoint": "",
+    "bucket_name": "",
+    "folder_prefix": "interview-digest/"
+  },
+  "_note": "把你的配置填入对应字段，留空表示未配置。funasr_api_key 是必填项。"
+}
